@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Actividad Unidad 2 | Ingeniería de Software</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f7fa;
+    color: #2c3e50;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+/* ENCABEZADO */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 40px;
+}
+
+.header-left h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1f3c88;
+}
+
+.header-left h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #5c6b7a;
+    margin-bottom: 8px;
+}
+
+.header-left p {
+    font-size: 15px;
+    color: #6c7a89;
+}
+
+.logo {
+    width: 110px;
+    height: auto;
+    border-radius: 12px;
+    background: white;
+    padding: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+/* TITULO CENTRAL */
+.main-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.main-title h3 {
+    font-size: 24px;
+    color: #1f3c88;
+    margin-bottom: 10px;
+}
+
+.main-title p {
+    color: #6c7a89;
+    font-size: 15px;
+}
+
+/* BOTONES */
+.menu {
+    display: grid;
+    gap: 18px;
+}
+
+.menu a {
+    display: block;
+    text-decoration: none;
+    background: #2d6cdf;
+    color: white;
+    padding: 18px;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.25s;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(45,108,223,0.15);
+}
+
+.menu a:hover {
+    background: #1f57bb;
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #7b8794;
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    .header-left h1 {
+        font-size: 26px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <div class="header-left">
+            <h1>Actividad Unidad 2</h1>
+            <h2>Ingeniería de Software</h2>
+            <p>
+                Estudiante: Uriel Palacios<br>
+                Universidad Nacional de Ingeniería
+            </p>
+        </div>
+
+        <img src="logoUni.webp" alt="Logo UNI" class="logo">
+
+    </div>
+
+    <!-- TARJETA PRINCIPAL -->
+    <div class="card">
+
+        <div class="main-title">
+            <h3>Evaluaciones Interactivas</h3>
+            <p>
+                Selecciona una actividad para comenzar
+            </p>
+        </div>
+
+        <div class="menu">
+
+            <a href="JCloze5Oraciones.htm">
+                JCloze — Completar Oraciones
+            </a>
+
+            <a href="JQuiz7Opciones.htm">
+                JQuiz — Selección Múltiple
+            </a>
+
+            <a href="JCrossCrucigrama.htm">
+                JCross — Crucigrama
+            </a>
+
+            <a href="JMatch7Opciones.htm">
+                JMatch — Emparejar Conceptos
+            </a>
+
+            <a href="JMixOracion1.htm">
+                JMix — Ordenar Oraciones
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Trabajo académico • Unidad 2 • Hot Potatoes
+    </div>
+
+</div>
+
+</body>
+</html>
